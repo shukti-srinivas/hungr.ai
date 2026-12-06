@@ -1,0 +1,6 @@
+{
+  "name": "hungr.ai",
+  "description": "Kingston, Ontario restaurant discovery and recommendation assistant for students, residents, and visitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
