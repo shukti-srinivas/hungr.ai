@@ -9,8 +9,8 @@ Build a web application called "hungr.ai", a Kingston, Ontario restaurant discov
 - "Midtown / Centre St" <br> <br>
 Upon launch, display and provide immediate access to the AI chatbot, which opens with the exact welcome message: "What would you like to eat today?" <br> <br>
 From there, support two entry paths: <br>
-Map path: Users who already know what they want can toggle to the map screen, and filter by neighborhood chip, use the search bar or zoom controls, and click a restaurant pin or title to open its profile tile. <br>
-Chatbot path: Users who want recommendations can remain on the default screen and enter a free-text prompt in the chatbot, reply to clarification prompts, ask brief side questions, and refine criteria in the same conversation thread without restarting. <br> <br>
+- Map path: Users who already know what they want can toggle to the map screen, and filter by neighborhood chip, use the search bar or zoom controls, and click a restaurant pin or title to open its profile tile. <br>
+- Chatbot path: Users who want recommendations can remain on the default screen and enter a free-text prompt in the chatbot, reply to clarification prompts, ask brief side questions, and refine criteria in the same conversation thread without restarting. <br> <br>
 When switching between map browsing and the chatbot, keep the active chat thread and criteria intact so users can inspect a restaurant on the map and return to their chat session.
 
 # RESTAURANT PROFILE TILE (MAP AND CHAT DISPLAY)
