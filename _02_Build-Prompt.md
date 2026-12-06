@@ -1,4 +1,4 @@
-**Original bBild prompt given below, incorporates and consolidates features from V4 system prompt**
+**Original Build prompt given below, incorporates and consolidates features from V4 system prompt**
 
 <br> <br>
 
