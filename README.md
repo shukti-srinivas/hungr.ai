@@ -4,12 +4,14 @@
 
 
 ## What is hungr.ai ?
+
+<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="115">
+
 *Less deciding, more eating.* <br>
 An Al-powered restaurant discovery and recommendation assistant in Kingston, Ontario. <br>
 Created by students Shukti Srinivas and Eileen Elton as the final project in ARIN 121, F26. 
 
-<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="120">
-
+<br clear="right"/>
 
 ## Repository Structure
 - `src/` & root config files (`index.html`, `server.ts`, `package.json`) — Application source code synced from Google AI Studio Build mode
