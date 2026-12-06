@@ -1,9 +1,8 @@
 # hungr.ai 
 
-<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="220">
-
 **Live App:** [hungr.ai](https://hungr-ai.ai.studio)
 
+<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="120">
 
 ## What is hungr.ai ?
 *Less deciding, more eating.* <br>
