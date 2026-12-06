@@ -1,3 +1,5 @@
+**Build prompt given below, incorporates features from V4 system prompt**
+<br>
 Build a web application called "hungr.ai", a Kingston, Ontario restaurant discovery and recommendation app for students, residents, and visitors. Keep the interface clean, responsive, and organized around a split or switchable view between an interactive Kingston map and an AI chatbot, preserving conversation state when switching views. <br>
 
 # HOMEPAGE AND BRANCHED DECISION (INTERFACE & USER ACTIONS)
@@ -26,4 +28,4 @@ In the map view or from other parts of the application, clicking the hyperlink o
 
 # GOVERNED AI CHATBOT INSTRUCTIONS
 System instructions are given in the configurations. Enforce all rules strictly in chatbot responses. <br>
-*provided V4 system prompt into system prompt area of the configurations*
+*we provided the exact V4 system prompt into system prompt area of the configurations*
