@@ -2,7 +2,7 @@
 
 **Live App:** [hungr.ai](https://hungr-ai.ai.studio)
 <br>
-![hungr.ai screenshot](public/assets/aistudio/image_2ef2e3c4.jpeg)
+<img src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai screenshot" width="200">
 
 
 ## What is hungr.ai ?
