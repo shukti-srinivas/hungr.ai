@@ -1,12 +1,12 @@
 Build a web application called "hungr.ai", a Kingston, Ontario restaurant discovery and recommendation app for students, residents, and visitors. Keep the interface clean, responsive, and organized around a split or switchable view between an interactive Kingston map and an AI chatbot, preserving conversation state when switching views. <br>
 
 # HOMEPAGE AND BRANCHED DECISION (INTERFACE & USER ACTIONS)
-## Display an interactive map of Kingston with a search bar, zoom controls, clickable restaurant pins/markers, and the exact five quick-filter neighborhood chips:<br>
+### Display an interactive map of Kingston with a search bar, zoom controls, clickable restaurant pins/markers, and the exact five quick-filter neighborhood chips:<br>
 "All Kingston" <br>
 "Near Campus / Union St" <br>
 "Downtown / Princess St" <br>
 "Downtown / Waterfront & King St" <br>
-"Midtown / Centre St" <br>
+"Midtown / Centre St" <br> <br>
 Upon launch, display and provide immediate access to the AI chatbot, which opens with the exact welcome message: "What would you like to eat today?" <br> <br>
 From there, support two entry paths: <br>
 Map path: Users who already know what they want can toggle to the map screen, and filter by neighborhood chip, use the search bar or zoom controls, and click a restaurant pin or title to open its profile tile. <br>
