@@ -14,16 +14,16 @@ Chatbot path: Users who want recommendations can remain on the default screen an
 When switching between map browsing and the chatbot, keep the active chat thread and criteria intact so users can inspect a restaurant on the map and return to their chat session.
 
 # RESTAURANT PROFILE TILE (MAP AND CHAT DISPLAY)
-Clicking a restaurant pin or title on the map / clicking a recommended restaurant tile in the chatbot will open and/or expand a structured restaurant profile displaying:
-Restaurant Name, UI Neighborhood Chip, and Street Address
-"Why it fits" (only shown when opened from chatbot recommendations)
-Opening Hours
-Approximate Meal Price (showing the Meal Min() to Meal Max() range for an entree, side, and drink before tax and tip, plus the Avg Meal ($) price)
-Menu Highlights & Prices (CAD)
-A collapsible dropdown section containing the Google Rating, review count/notes, and verified TikTok or Instagram links from <restaurant_data> CSV attached
-In the chatbot, render up to three recommendations as separate tiles arranged in a staggered layout; clicking a tile reveals or expands its full structured details.
+Clicking a restaurant pin or title on the map / clicking a recommended restaurant tile in the chatbot will open and/or expand a structured restaurant profile displaying: <br>
+Restaurant Name, UI Neighborhood Chip, and Street Address <br>
+"Why it fits" (only shown when opened from chatbot recommendations) <br>
+Opening Hours <br>
+Approximate Meal Price (showing the Meal Min() to Meal Max() range for an entree, side, and drink before tax and tip, plus the Avg Meal ($) price) <br>
+Menu Highlights & Prices (CAD) <br>
+A collapsible dropdown section containing the Google Rating, review count/notes, and verified TikTok or Instagram links from <restaurant_data> CSV attached <br> <br>
+In the chatbot, render up to three recommendations as separate tiles arranged in a staggered layout; clicking a tile reveals or expands its full structured details. <br>
 In the map view or from other parts of the application, clicking the hyperlink of a restaurant name will reveal its specific tile.
 
 # GOVERNED AI CHATBOT INSTRUCTIONS
-System instructions are given in the configurations. Enforce all rules strictly in chatbot responses.
+System instructions are given in the configurations. Enforce all rules strictly in chatbot responses. <br>
 *provided V4 system prompt into system prompt area of the configurations*
