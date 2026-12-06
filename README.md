@@ -15,6 +15,7 @@ Created as the final project in ARIN 121, F26.
 <br clear="right"/>
 
 ## Repository Structure
-- `src/` & root config files (`index.html`, `server.ts`, `package.json`) — Application source code synced from Google AI Studio Build mode
-- `prompts/` — Iterative system prompt versions (`V0`–`V4`) and the 12-restaurant Kingston dataset (`KGN-001` to `KGN-012`)
-- `workbook/` — Application Design, Playground Development, and Build Implementation 
+- `src/` & root config files (`index.html`, `server.ts`, `package.json`, etc) — Application source code synced from Google AI Studio Build mode
+- `_01_system_prompts/` — Iterative system prompt versions (`V0`–`V4`)
+- `_02_Build-Prompt.md/` — The initial Build prompt given to Google AI studio
+- `kingston balblasbjd/` — The CSV dataset containing the directory for the 12 restaurants
