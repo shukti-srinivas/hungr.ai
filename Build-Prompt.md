@@ -1,6 +1,6 @@
 Build a web application called "hungr.ai", a Kingston, Ontario restaurant discovery and recommendation app for students, residents, and visitors. Keep the interface clean, responsive, and organized around a split or switchable view between an interactive Kingston map and an AI chatbot, preserving conversation state when switching views.
 
-#HOMEPAGE AND BRANCHED DECISION (INTERFACE & USER ACTIONS)
+# HOMEPAGE AND BRANCHED DECISION (INTERFACE & USER ACTIONS)
 Display an interactive map of Kingston with a search bar, zoom controls, clickable restaurant pins/markers, and the exact five quick-filter neighborhood chips:
 "All Kingston"
 "Near Campus / Union St"
@@ -13,7 +13,7 @@ Map path: Users who already know what they want can toggle to the map screen, an
 Chatbot path: Users who want recommendations can remain on the default screen and enter a free-text prompt in the chatbot, reply to clarification prompts, ask brief side questions, and refine criteria in the same conversation thread without restarting.
 When switching between map browsing and the chatbot, keep the active chat thread and criteria intact so users can inspect a restaurant on the map and return to their chat session.
 
-#RESTAURANT PROFILE TILE (MAP AND CHAT DISPLAY)
+# RESTAURANT PROFILE TILE (MAP AND CHAT DISPLAY)
 Clicking a restaurant pin or title on the map / clicking a recommended restaurant tile in the chatbot will open and/or expand a structured restaurant profile displaying:
 Restaurant Name, UI Neighborhood Chip, and Street Address
 "Why it fits" (only shown when opened from chatbot recommendations)
@@ -24,6 +24,6 @@ A collapsible dropdown section containing the Google Rating, review count/notes,
 In the chatbot, render up to three recommendations as separate tiles arranged in a staggered layout; clicking a tile reveals or expands its full structured details.
 In the map view or from other parts of the application, clicking the hyperlink of a restaurant name will reveal its specific tile.
 
-#GOVERNED AI CHATBOT INSTRUCTIONS
+# GOVERNED AI CHATBOT INSTRUCTIONS
 System instructions are given in the configurations. Enforce all rules strictly in chatbot responses.
 *provided V4 system prompt into system prompt area of the configurations*
