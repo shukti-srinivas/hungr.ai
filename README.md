@@ -1,6 +1,9 @@
 # hungr.ai 
 
 **Live App:** [hungr.ai](https://hungr-ai.ai.studio)
+<br>
+![hungr.ai screenshot](public/assets/aistudio/image_2ef2e3c4.jpeg)
+
 
 ## What is hungr.ai ?
 *Less deciding, more eating.* <br>
