@@ -5,7 +5,7 @@
 
 ## What is hungr.ai ?
 
-<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="115">
+<img align="right" src="public/assets/aistudio/image_2ef2e3c4.jpeg" alt="hungr.ai logo" width="200">
 
 *Less deciding, more eating.* <br>
 An Al-powered restaurant discovery and recommendation assistant in Kingston, Ontario. <br>
