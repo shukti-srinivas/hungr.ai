@@ -1,3 +1,13 @@
-ReadME for hungr.ai
+# hungr.ai — Kingston AI Restaurant Guide
 
-description and content for the readme coming soon
+**Live App:** [[Open hungr.ai](https://hungr-ai.ai.studio)]
+
+## What is hungr.ai ?
+Less deciding, more eating.
+An Al-powered restaurant discovery and recommendation assistant in Kingston, Ontario.
+Created by students Shukti Srinivas and Eileen Elton as the final project in ARIN 121, F26. 
+
+## Repository Structure
+- `src/` & root config files (`index.html`, `server.ts`, `package.json`) — Application source code synced from Google AI Studio Build mode
+- `prompts/` — Iterative system prompt versions (`V0`–`V4`) and the 12-restaurant Kingston dataset (`KGN-001` to `KGN-012`)
+- `workbook/` — Application Design, Playground Development, and Build Implementation 
