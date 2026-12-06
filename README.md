@@ -3,8 +3,8 @@
 **Live App:** [[Open hungr.ai](https://hungr-ai.ai.studio)]
 
 ## What is hungr.ai ?
-Less deciding, more eating.
-An Al-powered restaurant discovery and recommendation assistant in Kingston, Ontario.
+*Less deciding, more eating.* <br>
+An Al-powered restaurant discovery and recommendation assistant in Kingston, Ontario. <br>
 Created by students Shukti Srinivas and Eileen Elton as the final project in ARIN 121, F26. 
 
 ## Repository Structure
