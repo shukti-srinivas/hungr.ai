@@ -10,7 +10,7 @@
 *Less deciding, more eating.* <br> <br>
 An Al-powered restaurant discovery and recommendation assistant for Kingston, Ontario. <br> <br> <br>
 Let hungr.ai know what you are craving, where you are, and your budget. It'll do the rest of the research. <br> <br> <br> <br>
-Created by students Shukti Srinivas and Eileen Elton as the final project in ARIN 121, F26. 
+Created as the final project in ARIN 121, F26. 
 
 <br clear="right"/>
 
