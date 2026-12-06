@@ -1,6 +1,6 @@
 # hungr.ai — Kingston AI Restaurant Guide
 
-**Live App:** [hungr.ai](https://hungr-ai.ai.studio)]
+**Live App:** [hungr.ai](https://hungr-ai.ai.studio)
 
 ## What is hungr.ai ?
 *Less deciding, more eating.* <br>
